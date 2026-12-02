@@ -1,0 +1,69 @@
+{
+    "doi": "10.1067/mcp.2003.10",
+    "checks": {
+        "target": false,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude sur 21 sujets sains. Diminution des concentrations plasmatiques de la ciclosporine et augmentation de sa clairance",
+    "english_summary": "An open-label clinical study was conducted in 21 healthy young men and women, a two-way crossover study with a St. John's Wort intervention (300mg 3 times a day for 12days) to assess its effects on CYP3A and MDR1 activities using oral midazolam 4mg and IV 1mg, fexofenadine 180mg, and cyclosporine 2,5mg/kg as probe drugs for CYP3A4, MDR1 (P-gp) as well as CYP3A4 and MDR1 respectively.\n\nThe study demonstrated a significant effect of St. John’s Wort extract (Jarsin 300mg, LI 160) on CYP3A4 and MDR1 (P-glycoprotein). St. John’s Wort induces both CYP3A4 and MDR1 (P-glycoprotein) through activation of the pregnane X receptor (PXR), leading to enhanced metabolism and efflux transport of cyclosporine. Indeed, after the introduction of St. John’s wort, cyclosporine clearance was increased by 63% and its Cmax decreased by 28%.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 21 jeunes hommes et femmes en bonne santé, via une étude croisée à deux voies avec une intervention à base de millepertuis (300mg trois fois par jour pendant 12 jours) pour évaluer ses effets sur les activités du CYP3A et du MDR1 en utilisant le midazolam 4mg per os et 1mg IV, la fexofénadine 180mg et la cyclosporine 2,5mg/kg comme médicaments traceurs pour le CYP3A4, le MDR1 (P-gp) ainsi que CYP3A4 et le MDR1 respectivement. \n\nL'étude a démontré un effet significatif de l'extrait de millepertuis (Jarsin 300mg, LI 160) sur le CYP3A4 et MDR1 (P-glycoprotéine) . Le millepertuis induit à la fois le CYP3A4 et le MDR1 (P-glycoprotéine) par l'activation du récepteur X des prégnanes (PXR), conduisant à un métabolisme accru et au transport d'efflux de la cyclosporine. En effet, après l'introduction du millepertuis, la clairance de la ciclosporine a été augmentée de 63% et sa Cmax diminuée de 28%.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s Wort",
+            "value": "St John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract (Jarsin 300 dragee, LI 160)",
+            "value": "Extract (Jarsin 300 dragee, LI 160)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Neoral",
+            "value": "Neoral",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "CICLOSPORIN",
+            "value": "CICLOSPORIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: manque de dosage des médicaments traceurs et du millepertuis. Conclusion : manque de données du médicament/ résultats expérimentaux, manque de précision. Herb : espèce incomplète. Target CYP3A4 et ABCB1 ! un résumé à mettre en plus pour ABCB1 ?"
+}

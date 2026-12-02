@@ -1,0 +1,70 @@
+{
+    "doi": "10.1182/blood-2004-04-1240",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 10 sujets recevant 300mg 3 fois/jour pdt 14 jours d'extrait de millepertuis. Réduction de 32% (p<0.0001) de l'AUC et réduction de 29% de la Cmax (p<0.005) de l'imatinib. Induction du CYP3A4.",
+    "english_summary": "A clinical study was conducted in 10 volunteers, a single-arm study evaluating the impact of St. John's Wort, on imatinib pharmacokinetics. The study demonstrated a significant effect of oral administration of St. John's Wort dried extract (300 mg three times daily) on CYP3A4. St. John's Wort induces the expression of CYP3A4, the primary enzyme responsible for imatinib metabolism, leading to a decrease of imatinib AUC by 32%, Cmax by 29% and half-life by 21%.",
+    "french_summary": "Une étude clinique a été menée auprès de 10 volontaires, une étude en simple bras évaluant l'impact du millepertuis, sur la pharmacocinétique de l'imatinib 400mg. L'étude a démontré un effet significatif de l'administration orale d'extrait sec de millepertuis (300 mg trois fois par jour) sur le CYP3A4. Le millepertuis induit l'expression du CYP3A4, l'enzyme principale responsable du métabolisme de l'imatinib, entraînant une diminution de l'AUC de l'imatinib de 32%, de la Cmax de 29% et du temps de demi-vie de 21%.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John's Wort",
+            "value": "St John's Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "Hypericum perforatum",
+            "value": "Hypericum perforatum",
+            "error": false
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin (primary active constituent)",
+            "value": "Hyperforin (primary active constituent)",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Oral administration of dried extract (300 mg) thrice daily",
+            "value": "NA",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "FRESH OR DRIED AERIAL PART",
+            "value": "NA",
+            "error": true
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Gleevec",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "IMATINIB",
+            "value": "IMATINIB",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score",
+        "Incongruent conclusions and content in summary"
+    ],
+    "other_errors": "Other errors: détails en trop, mauvaise conclusion et manque de données. Herb : pas de données concernant la préparation ou la partie de la plante. Drug : pas de nom commercial "
+}

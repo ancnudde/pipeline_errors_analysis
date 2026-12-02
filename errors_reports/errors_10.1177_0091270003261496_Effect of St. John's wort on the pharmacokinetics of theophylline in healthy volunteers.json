@@ -1,0 +1,69 @@
+{
+    "doi": "10.1177/0091270003261496",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique randomisée en crossover sur 12 hommes sains recevant 1 dose 400mg et 300mg 3 fois/jour de millepertuis (comprimé d'extrait) durant 15 jours. Pas de changement dans la pharmacocinétique de la théophylline.",
+    "english_summary": "An open-label clinical study was conducted in 12 healthy Japanese male volunteers using a crossover study : single oral dose of theophylline with or without a previous administration of St. John’s Wort extract in caplet 300mg three times a day for 15days.  Theophylline is predominantly metabolized by CYP1A2, with minor contributions from CYP2E1 and CYP3A4. St. John’s Wort (SJW) is known to induce CYP3A4 and P-glycoprotein, but its effect on CYP1A2 is less well understood. The study showed a non-significant effect of St. John’s Wort  form on CYP1A2.\nThe 15-day treatment with SJW did not significantly alter the plasma pharmacokinetics of theophylline, suggesting that SJW’s effect on CYP1A2, if any, is not sufficient to influence theophylline metabolism within this timeframe. The tendency to increase the urinary metabolite ratio of  1-methyluric acid (1U) may indicate a minor effect on theophylline metabolism, possibly involving CYP1A2, CYP2E1, or xanthine oxidase, but further studies are needed to confirm this.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 12 volontaires japonais masculins en bonne santé via une étude croisée : dose oral unique de théophylline 400mg avec ou sans une administration préalable de cachets d'extrait millepertuis 300 mg, trois fois par jour pendant 15 jours. La théophylline est principalement métabolisée par le CYP1A2, avec des contributions mineures du CYP2E1 et du CYP3A4. Le millepertuis est connu pour induire le CYP3A4 et la P-glycoprotéine, mais son effet sur le CYP1A2 est moins bien compris. L'étude a montré un effet non significatif de l'extrait de millepertuis sur le CYP1A2.\nLe traitement de 15 jours avec le SJW n'a pas significativement modifié la pharmacocinétique plasmatique de la théophylline, suggérant que l'effet du SJW sur le CYP1A2, s'il existe, n'est pas suffisant pour influencer le métabolisme de la théophylline dans ce délai. La tendance à augmenter le ratio métabolite urinaire de l'acide 1-méthylurique (1U) pourrait indiquer un effet mineur sur le métabolisme de la théophylline, impliquant éventuellement le CYP1A2, le CYP2E1 ou la xanthine oxydase, mais des études supplémentaires sont nécessaires pour confirmer cela.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hypericin, Hyperforin",
+            "value": "Hypericin, Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract in caplet form (300 mg, three times a day for 15 days)",
+            "value": "Extract in caplet",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "THEODUR",
+            "value": "THEODUR",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "THEOPHYLLINE",
+            "value": "THEOPHYLLINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP1A2",
+            "value": "CYP1A2",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: espèce de la plante incomplète, Missing condition from the study : méthode de l'étude mal determiner, posologie médicament incomplète,  métabolite mal déterminé"
+}

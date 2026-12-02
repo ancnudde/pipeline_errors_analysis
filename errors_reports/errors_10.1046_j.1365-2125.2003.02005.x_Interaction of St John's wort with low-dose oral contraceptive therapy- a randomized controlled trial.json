@@ -1,0 +1,72 @@
+{
+    "doi": "10.1046/j.1365-2125.2003.02005.x",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 18 sujets recevant 300mg 3 fois/j pdt 28 jours d'extrait de millepertuis dosé à 0,3% d'hypericine. Prise de contraceptif oral. Diminution de ~44% l'AUC(0-24)(p=0.001), de ~18% du Cmax (p=0.005), pdt le cycle A de ~42% (p=0.001) et de ~23% (p<0.001) pdt le cycle B. Inhibition de CYP2C9/CYP2C19 et/ou induction de CYP3A4.",
+    "english_summary": "An open-label clinical study was conducted in 18 healthy females with regular menstrual cycles who were not pregnant or lactating. The study consisted of three cycles: a control cycle (oral contraceptive alone : 0,02mg ethinyloestradiol; 0,15 desogestrel), Cycle A (oral contraceptive + 300 mg St. John’s Wort twice daily), and Cycle B (oral contraceptive + 300 mg St. John’s Wort three times daily). The study did not demonstrate any significant change in ovarian activity, serum estradiol and progesterone levels compared to taking the contraceptive alone. When comparing the different A and B cycles with the control cycle, the study did not demonstrate significant changes in the AUC and Cmax of ethinyloestradiol, but there was a decrease in the AUC and Cmax of 3-ketodesogestrel by 43.9% and 17.8% for the cycle A and  41,7% and 22.8% for cycle B. Bleeding was also reported in 35% of women during the control cycle and in 77% and 88% of women during cycles A and B. These results would be explained because St. John’s wort would induce CYP3A4 and could inhibit CYP2C9/CYP2C19, leading to increased metabolism and decreased formation of 3-ketodesogestrel from desogestrel, respectively. Induction of CYP3A4 and PgP is not considered to be potent enough to influence the pharmacokinetics of ethinyl estradiol.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 18 femmes en bonne santé ayant des cycles menstruels réguliers, non enceintes ou allaitantes. L'étude comprenait trois cycles : un cycle témoin (contraceptif oral seul : 0,02mg ethinyloestradiol; 0,15 desogestrel), le cycle A (contraceptif oral + 300 mg de millepertuis deux fois par jour) et le cycle B (contraceptif oral + 300 mg de millepertuis trois fois par jour). L'étude n'a pas démontré de changement significatif quant à l'activité ovarienne, les taux sériques en oestradiol et en progestérone en comparaison avec la prise du contraceptif seul. En comparant les différents cycles A et B avec le cycle de contrôle, l'étude n'a pas démontré de changements significatifs quant à L'AUC et la Cmax de l'ethinyloestradiol mais il y a eu une diminution de l'AUC et de la Cmax de la 3-ketodesogestrel de 43,9% et 17,8% pour le cycle A et 41,7% et 22,8% pour le cycle B. Des saignements ont aussi été rapportés chez 35% des femmes pendant le cycle contrôle et chez 77% et 88% des femmes pendant le cycle A et B.\nCes résultats seraient expliqués car le millepertuis induirait le CYP3A4 et pourrait inhiber le CYP2C9/CYP2C19, entraînant respectivement une augmentation du métabolisme et une diminution de la formation de 3-kétodésogestrel à partir du désogestrel. L'induction du CYP3A4 et de la PgP ne serait pas assez puissante pour influencer la pharmacocinétique de l’éthinylestradiol.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin, I3,II8-biapigenin",
+            "value": "Hyperforin, I3,II8-biapigenin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Standardized extract (LI160) in methanol 80% v/v, film-coated tablets (300 mg)",
+            "value": "Standardized extract (LI160) in methanol 80% v/v, film-coated tablets (300 mg)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Mercilon",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "DESOGESTREL",
+            "value": "DESOGESTREL",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease of drug levels",
+            "value": "substrat",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Lack of standardisation",
+        "Inadequate description level",
+        "Other references considered as current",
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: informations sans importance, conclusion incomplète, mauvaise compréhension de la conclusion, manque de résultats et d'information dans la conclusion. "
+}

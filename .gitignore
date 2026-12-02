@@ -9,8 +9,6 @@ env/
 myenv/
 
 # Local analysis data
-/all_with_babine.json
-/errors_reports/
 /error_reports.zip
 
 # Local secrets

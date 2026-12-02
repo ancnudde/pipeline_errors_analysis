@@ -1,0 +1,69 @@
+{
+    "doi": "10.1592/phco.24.16.1508.50958",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Diminution de l'aire sous la courbe de l'imatinib de 30% et augmentation de sa clairance de 43% Etude en cross over sur 10 volontaires sains recevant des doses uniques d'imatinib (400mg) avant et après 15 jours de millepertuis (900mg). Réduction de 32% de ASC de l'imatinib, de 29% de sa Cmax et de 21% de sa demi-vie. Diminution possible de l'efficacité clinique de l'imatinib. Induction du CYP 3A4.",
+    "english_summary": "An open-label clinical study was conducted in 10 healthy adult volunteers. Single 400-mg oral doses of imatinib were administered before and after a 2-week treatment with St. John’s wort (300 mg, three times daily). The study demonstrated a significant effect of oral administration of St. John’s wort dried extract on CYP3A4. St. John’s wort induces CYP3A4 and P-glycoprotein, leading to increased metabolism and reduced bioavailability of imatinib, there is a 32% decreasing in the AUC, 29% in Cmax and 21% half-life. Hyperforin, the active component, binds to and activates the pregnane X receptor (PXR), thereby increasing CYP3A4 mRNA expression.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 10 volontaires adultes en bonne santé. Des doses orales uniques de 400 mg d'imatinib ont été administrées avant et après un traitement de deux semaines avec du millepertuis (300 mg, trois fois par jour). L'étude a démontré un effet significatif de l'administration orale d'extrait sec de millepertuis sur le CYP3A4. Le millepertuis induit le CYP3A4 et la P-glycoprotéine, entraînant une augmentation du métabolisme et une réduction de la biodisponibilité de l'imatinib, on observe une diminution de 32% de l'AUC,  de 29% de sa Cmax et de 21% de sa demi-vie. L'hyperforine, le composant actif, se lie et active le récepteur X des pregnanes (PXR), augmentant ainsi l'expression de l'ARNm du CYP3A4.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "Hypericum perforatum",
+            "value": "Hypericum perforatum",
+            "error": false
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Oral administration of dried extract (300 mg, 3 times/day for 2 weeks)",
+            "value": "Oral (300 mg)",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Gleevec",
+            "value": "Gleevec",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "IMATINIB",
+            "value": "IMATINIB",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: préparation de la plante n'a pas été indiqué dans l'étude, répétition dans le résumé, il manque les données cliniques"
+}

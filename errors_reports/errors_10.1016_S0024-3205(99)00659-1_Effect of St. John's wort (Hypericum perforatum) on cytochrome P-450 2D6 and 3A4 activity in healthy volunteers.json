@@ -1,0 +1,70 @@
+{
+    "doi": "10.1016/S0024-3205(99)00659-1",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 28 sujets recevant 240mg 2fois/jour durant 10 jours de millepertuis à faible taux d'hyperforin (capsules contenant 60mg d'extrait, à 0,25mg hypericines total et 0,88mg d'hyperforine). Aucun effet sur la pharmacocinétique de l' alprazolam. Aucun effet sur CYP3A4. Deuxième étude sur 7 sujets recevant 300mg 3 fois/jour durant 4 jours de millepertuis (capsule dosé à 0.3% d'hypericine). Aucun effet sur la pharmacocinétique de l' alprazolam. Aucun effet sur CYP3A4",
+    "english_summary": "A clinical study was conducted in seven healthy volunteers. The study involved the administration of probe substrates dextromethorphan (1x30mg) and alprazolam (3 personnes 1x1mg, 4 personnes 1x2mg), both with and without the prior co-administration of St. John’s Wort. The results showed a non-significant effect of a commercial St. John’s Wort formulation (300 mg three times daily, standardized to 0.3% hypericin for four days) on CYP2D6. St. John’s Wort did not inhibit significantly CYP2D6 activity, as measured by dextromethorphan metabolic ratios in healthy volunteers.",
+    "french_summary": "Une étude clinique a été menée auprès de sept volontaires en bonne santé. L’étude impliquait l’administration de substrats sondes, le dextrométhorphane (1x30mg)et l’alprazolam (3 personnes 1x1mg, 4 personnes 1x2mg), avec et sans co-administration de millepertuis en en amont. Les résultats ont montré un effet non significatif d'une formulation commerciale de millepertuis (SOLARAY®, 300 mg, standardisé à 0,3 % d'hypéricine) sur le CYP2D6. Le millepertuis n'a pas inhibé significativement l'activité du CYP2D6, telle que mesurée par les ratios métaboliques du dextrométhorphane chez des volontaires sains.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hypericin/hyperforin",
+            "value": "hypericin/hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "commercial formulation (SOLARAY®, 300 mg, standardized to 0.3% hypericin)",
+            "value": "SOLARAY®, 300 mg, standardized to 0.3% hypericin",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "neither inducer nor inhibitor",
+            "value": "neither inducer nor inhibitor",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Benylin DM®",
+            "value": "Benylin DM®",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "DEXTROMETHORPHAN",
+            "value": "DEXTROMETHORPHAN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP2D6",
+            "value": "CYP2D6",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score",
+        "Lack of standardisation"
+    ],
+    "other_errors": "Other errors: détails non nécessaire et informations manquantes ( posologie), manque de détail dans la conclusion. Espèce incomplète, préparation"
+}

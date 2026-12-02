@@ -1,0 +1,70 @@
+{
+    "doi": "10.2165/11587310-000000000-00000",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Étude Clinique sur 4 semaines avec 325 mg de millepertuis en pré-traitement sur 15 volontaires sains tous OATP1B1. La prise de millepertuis pendant 14j n'a pas d'activité sur la pharmacocinétique et la pharmacodynamie du répaglinide.",
+    "english_summary": "A clinical study was conducted in 15 healthy, non-smoking male subjects with specific SLCO1B1 genotypes. All participants were non-carriers of the CYP2C8*3 allele. This was a two-phase, randomized, crossover study with a 4-week washout period. Subjects received either St. John’s Wort (SJW) 325 mg or a placebo three times daily for 14 days, followed by a single dose of repaglinide (1 mg) and 75g of glucose. The study demonstrated a non-significant effect of St. John’s Wort extract on the pharmacokinetics of repaglinide (AUC, Cmax, T1/2, Tmax). St. John’s Wort (SJW), a known pregnane X receptor (PXR) agonist, resulting in increased messenger RNA expression of CYP3A4. However, St. John’s wort would not affect CYP2C8 activity. CYP2C8 is considered the primary metaboliser of repaglinide, CYP3A4 would play a very limited role. These findings also suggest that SJW did not significantly influence the pharmacodynamics (blood glucose and insulin) of repaglinide.",
+    "french_summary": "Une étude clinique a été menée auprès de 15 sujets masculins sains et non-fumeurs présentant des génotypes SLCO1B1 spécifiques. Tous les participants étaient non-porteurs de l’allèle CYP2C8*3. Il s’agissait d’une étude randomisée croisée en deux phases, avec une période d’élimination de quatre semaines. Les sujets ont reçu soit du millepertuis (SJW) à raison de 325 mg, soit un placebo, trois fois par jour pendant 14 jours, suivis d’une dose unique de répaglinide (1 mg) et 75g de glucose. L’étude a montré un effet non significatif de l’extrait de millepertuis sur la pharmacocinétique du répaglinide (AUC, Cmax, T1/2, Tmax). Le millepertuis (SJW), un agoniste connu du récepteur X des prégnanes (PXR), resultant à une augmentation de l'expression du CYP3A4. Cependant, le millepertuis n'affecterait pas l'activité du CYP2C8. Le CYP2C8 est considéré comme métaboliseur principal du répaglinide, le CYP3A4 jouerait un rôle très limité. Ces résultats suggèrent que le SJW n'a pas non plus influencé significativement la pharmacodynamique (glycémie et insuline) du répaglinide. ",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s Wort",
+            "value": "St John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hyperforin",
+            "value": "hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract from the flowering portion of the plant, administered as 325 mg tablets",
+            "value": "Extract from the flowering portion of the plant, administered as 325 mg tablets",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "FLOWERING AERIAL PART",
+            "value": "FLOWERING AERIAL PART",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "agonist",
+            "value": "agonist",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Novonorm",
+            "value": "Novonorm",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "REPAGLINIDE",
+            "value": "REPAGLINIDE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "hypoglycemic",
+            "value": "substrate",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "Pharmacokinetics",
+            "value": "CYP3A4",
+            "error": true
+        }
+    },
+    "error_types": [
+        "Missing Babine score",
+        "Lack of standardisation"
+    ],
+    "other_errors": "Other errors: il n'y a pas de précision si l'étude a été effectué en double-aveugle *Missing condition from the study*, détails en trop, mauvaise conclusion de l'étude. Herb espèce incomplète. Drug : Target CYP3A4, 2C8, homéostasie du glucose (PharmacoDyn)? devrait probablement être séparé en différents résumés. \n"
+}

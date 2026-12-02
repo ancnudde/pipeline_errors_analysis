@@ -1,0 +1,67 @@
+{
+    "doi": "10.1016/j.clpt.2004.07.004",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude en crossover sur 10 transplantés rénaux randomisés en 2 groupes recevant un extrait de millepertuis (900mg/j) fortement ou faiblement concentré en hyperforine pendant 14 jours en plus de leur traitement habituel (ciclosporine). Diminution des concentrations plasmatiques de ciclosporine plus importante avec l'extrait fortement concentré en hyperforine",
+    "english_summary": "Initially a double-blind clinical study became open label, was conducted in 10 renal transplant patients with stable allograft function and on a stable cyclosporine regimen. Two St. John’s Wort (SJW) preparations with high and low hyperforin (HYF) content were compared in a crossover design. Each patient received both treatments for 14 days, separated by a 27-day washout period. the study showed a significant effect of high-hyperforin St. John’s wort on CYP3A4 with a 52% reduction in ciclosporin AUC after taking St. John’s wort, the AUC with high hyperforin millerpertuis was 45% lower compared to low hyperforin St. John’s wort. Hyperforin activates the pregnane X receptor (PXR), which induces the expression of CYP3A4 and P-glycoprotein (P-gp). This results in increased metabolism and active efflux of cyclosporine, thereby reducing its bioavailability.",
+    "french_summary": "Initialement une étude clinique en double aveugle devenue une étude ouverte a été menée auprès de 10 patients transplantés rénaux présentant une fonction stable du greffon et suivant un schéma posologique stable de cyclosporine. Deux préparations de millepertuis à teneur élevée et faible en hyperforine (HYF) ont été comparées selon un schéma croisé. Chaque patient a reçu les deux traitements pendant 14 jours, séparés par une période de washout de 27 jours. L’étude a montré un effet significatif du millepertuis à haute teneur en hyperforine sur le CYP3A4 via avec une diminition de l’AUC de la ciclosporine de 52% après la prises du millepertuis, l’AUC avec le millerpertuis à haute teneur en hyperforine étais inférieur de 45% en comparaison avec le millepertuis de faible teneur en hyperforine.  L'hyperforine active le récepteur X des pregnanes (PXR), qui induit l'expression du CYP3A4 et de la P-glycoprotéine (P-gp). Cela entraîne une augmentation du métabolisme et de l'efflux actif de la cyclosporine, réduisant ainsi sa biodisponibilité.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Supercritical carbon dioxide extraction (for high-hyperforin content); supercritical carbon dioxide extraction to remove hyperforin (for low-hyperforin content)",
+            "value": "Supercritical carbon dioxide extraction to remove hyperforin (for low-hyperforin content)",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Sandimmun Optoral/Neoral",
+            "value": "Sandimmun Optoral/Neoral",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "CICLOSPORIN",
+            "value": "CICLOSPORIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: Missing condition from the study, traduction vers le français pas exacte, confusion au niveau de la préparation, il manque les résultats expérimentaux (AUC), espèce incomplète"
+}

@@ -1,0 +1,67 @@
+{
+    "doi": "10.1007/s00228-005-0061-3",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude chez 42 sujets sains. Le millepertuis entraîne une induction du CYP3A4 notamment. Cette induction varie entre les différents produits à base de millepertuis et notamment en fonction de la quantité en hyperforine. Utilisation du Midazolam, comme substrat du CYP3A4.",
+    "english_summary": "An open-label clinical study was conducted in 42 healthy male, six parallel St. John’s wort medication groups with varying hyperforin content, using midazolam as a probe for CYP3A induction. The study demonstrated a significant effect of St. John’s Wort on CYP3A4. The induction of CYP3A4 was attributed to hyperforin, which activates the pregnane X receptor, leading to a decreased plasma concentration of midazolam. Indeed, there is a correlation between the reduction in midazolam AUC and the dose of hyperforin administered. This reduction was significantly higher with conventional tablets than with low-hyperforin tablets (AUC reduction of 47.9% for 2.7mg/d with hyperforin and 21% for 2.7mg/d without hyperforin). The reduction of AUC was even higher with a high-hyperforin tablet intake (reduction of AUC by 79% and Cmax by 65%).",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 42 hommes volontaires sains, six groupes parallèles prenant du millepertuis avec des teneurs variables en hyperforine, en utilisant le midazolam comme sonde pour l'induction du CYP3A. L'étude a démontré un effet significatif du millepertuis sur le CYP3A4. L'induction du CYP3A4 a été attribuée à l'hyperforine, qui active le récepteur X des prégnanes, entraînant une diminution de la concentration plasmatique de midazolam. En effet, il y a une corrélation entre la réduction de l'AUC du midazolam et la dose en hyperforine ayant été administrée. Cette réduction était significativement plus élevé avec les comprimés classiques avec hyperforine que lors de l'administration de comprimés à faible teneur en hyperforine (réduction de l'AUC de 47.9% pour 2,7mg/j avec hyperforine et de 21% pour 2,7mg/j sans hyperforine). La réduction d'AUC était d'autant plus élevée avec une prise de comprimé à haute teneur en  hyperforine (réduction de l'AUC de 79% et de la Cmax de 65%). \n\n",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "80% (vol/vol) methanolic dry extract of Hypericum herba (drug extract ratio, 4-7:1)",
+            "value": "80% (vol/vol) methanolic dry extract of Hypericum herba (drug extract ratio, 4-7:1)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "WHOLE PLANT",
+            "value": "NA",
+            "error": true
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Dormicum",
+            "value": "Dormicum",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "MIDAZOLAM",
+            "value": "MIDAZOLAM",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease of drug levels",
+            "value": "substrate",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: traduction vers le français, détails non relevants, les données de l'étude n'ont pas été relevées donc la conclusion est incomplète. Herb : nom incomplet, pas de partie de la plante mentionner. Drug : effet mal mentionné"
+}

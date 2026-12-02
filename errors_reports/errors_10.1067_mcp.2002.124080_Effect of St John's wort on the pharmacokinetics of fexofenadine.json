@@ -1,0 +1,70 @@
+{
+    "doi": "10.1067/mcp.2002.124080",
+    "checks": {
+        "target": false,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude sur 12 volontaires sains recevant 60mg de féxofénadine puis une dose unique de 900mg de millepertuis puis une dose continue pendant 15 jours. Après la dose unique , augmentation significative de la Cmax de 45% et diminution significative de la clairance de la féxofénadine de 20%. La prise durable de millepertuis inverse ces effets. Inhibition puis induction de la glycoprotéine P ?",
+    "english_summary": "A clinical study was conducted in 12 healthy volunteers (9 women and 3 men) using a 3-period, open-label design. The study involved the administration of fexofenadine (1x60mg) under three conditions: before St. John’s wort intake, with a single dose of St. John’s wort (900mg), and after two weeks of treatment with St. John’s wort (300mg three times daily). The results demonstrated a significant effect of St. John’s wort extract on PgP. Specifically, a single-dose administration of St. John’s wort inhibited intestinal P-glycoprotein, thereby increasing fexofenadine bioavailability, increasing Cmax by 45% and reducing oral clearance by 20%, there was no change in T1/2, Tmax and CLr. In contrast, long-term administration induced P-glycoprotein expression, which reduced fexofenadine bioavailability and increased its oral clearance. Thus, there was a consistent nonsignificant decrease in fexofenadine Cmax and AUC. CLr, Tmax, T1/2 , and urinary excretion of fexofenadine were unchanged. Long-term administration of St. John’s wort at this dose has not concreted on P-glycoprotein activity, and significant drug interactions are unlikely to reflect modulation of this transporter alone.",
+    "french_summary": "Une étude clinique a été menée auprès de 12 volontaires sains (9 femmes et 3 hommes) selon un protocole ouvert à trois périodes. L'étude a impliqué l'administration de fexofénadine dans trois conditions : avant la prise de millepertuis, avec une dose unique de millepertuis (900mg), et après deux semaines de traitement avec du millepertuis (300mg 3x/j). Les résultats ont démontré un effet significatif de l'extrait de millepertuis sur PgP. Plus précisément, une administration en dose unique de millepertuis a inhibé la P-glycoprotéine intestinale, augmentant ainsi la biodisponibilité de la fexofénadine. Augmentant la Cmax de 45% et réduisant la clairance orale de 20 %, il n'y a pas eu de changement concernant le T1/2, Tmax et CLr. En revanche, une administration à long terme a induit l'expression de la P-glycoprotéine, ce qui a réduit la biodisponibilité de la fexofénadine et augmenté sa clairance orale. Ainsi, il a eu une diminution non significative de l'AUC et de la Cmax de la fexofénadine. la CLr, tmax, t1/2 et l'excretion urinaire étaient inchangés. L’administration à long terme de millepertuis à cette dose n’a pas eu d’effet concret sur l’activité de la glycoprotéine P, et il est peu probable que des interactions médicamenteuses significatives reflètent une modulation de ce seul transporteur.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin, Hypericin",
+            "value": "Hyperforin, Hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract from capsules (Sundown brand)",
+            "value": "Extract from capsules (300mg,  900µg hypericin)",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inhibitor",
+            "value": "inhibitor/ inductor",
+            "error": true
+        },
+        "Commercial names": {
+            "initial_value": "Allegra",
+            "value": "Allegra",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "FEXOFENADINE",
+            "value": "FEXOFENADINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "ABCB1",
+            "value": "PgP",
+            "error": true
+        }
+    },
+    "error_types": [
+        "Lack of standardisation",
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: protocole de l'étude pas entièrement bien compris, détails non relevants en trop, manque de dosage du médicament et de la plante, manque de données pour la conclusion, manque de conclusion globale concernant l'étude. Herb : nom de l'espèce incomplet, préparation mal exprimé et incomplète. Drug : target non exprimé comme dans le document "
+}

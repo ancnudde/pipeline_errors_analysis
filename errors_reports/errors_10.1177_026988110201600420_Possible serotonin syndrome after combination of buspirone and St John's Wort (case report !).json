@@ -1,0 +1,69 @@
+{
+    "doi": "10.1177/026988110201600420",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "",
+    "english_summary": "A clinical study was conducted on a 27-year-old married female with generalized anxiety disorder (GAD), diagnosed using DSM-III-R criteria. This case report describes a single patient treated with buspirone who self-medicated with St. John’s Wort, leading to a possible serotonin syndrome (SS). The study demonstrated a non-significant effect of St. John’s Wort standardized extract (in tablet form) on serotonin receptors. Buspirone acts as a partial agonist at 5-HT1A receptors, whereas St. John’s Wort functions as a non-selective serotonin reuptake inhibitor and upregulates postsynaptic 5-HT1A and 5-HT2A receptors. Concomitant administration likely caused overstimulation of 5-HT1A receptors, contributing to serotonin syndrome.",
+    "french_summary": "Une étude clinique a été menée sur une femme mariée de 27 ans souffrant de trouble d'anxiété généralisée (TAG), diagnostiqué selon les critères du DSM-III-R. Ce rapport de cas décrit une patiente traitée par la buspirone et qui s'est automédiquée avec du millepertuis, entraînant un possible syndrome sérotoninergique (SS). L'étude a montré un effet non significatif de l'extrait standardisé de millepertuis (sous forme de comprimé) sur les récepteurs de la sérotonine. La buspirone agit comme un agoniste partiel des récepteurs 5-HT1A, tandis que le millepertuis fonctionne comme un inhibiteur non sélectif de la recapture de la sérotonine et régule à la hausse les récepteurs postsynaptiques 5-HT1A et 5-HT2A. L'administration concomitante a probablement provoqué une surstimulation des récepteurs 5-HT1A, contribuant au syndrome sérotoninergique.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s Wort",
+            "value": "St John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "perforatum",
+            "error": false
+        },
+        "Active molecule": {
+            "initial_value": "hypericin",
+            "value": "hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "standardized extract (tablet form)",
+            "value": "standardized extract (tablet form)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "agonist",
+            "value": "agonist",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Buspar",
+            "value": "Buspar",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "BUSPIRONE",
+            "value": "BUSPIRONE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "agonist",
+            "value": "agonist",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "Serotonin_Receptors",
+            "value": "Serotonin_Receptors",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: Wrong article type in triage step : case report"
+}

@@ -1,0 +1,70 @@
+{
+    "doi": "10.1345/aph.1H602",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 8 hommes recevant 1 dose de 400mg d'ibuprofène et 300mg 3 fois/jour de millepertuis (comprimé d'extrait) durant 3 semaines. Pas de changements de l'AUC et de la Cmax du S(+) et R(-)-ibuprofène.",
+    "english_summary": "A clinical study was conducted in eight healthy male subjects, single-dose of ibuprofen were evaluated before and after 21 days of  St. John’s wort 300mg three times a day administration . The study demonstrated a non-significant effect of standardized St. John’s wort extract (0.3% hypericin) on CYP2C9. While St. John’s wort may influence CYP2C9-mediated metabolism of ibuprofen, no significant effect on AUC (area under the curve) or Cmax (maximum concentration) was observed. The observed decrease in mean residence time could be attributed to increased clearance, faster absorption, or altered distribution of the S-(+)-ibuprofen enantiomer.",
+    "french_summary": "Une étude clinique a été menée auprès de huit sujets masculins en bonne santé, une dose unique d'ibuprofène a été évaluée avant et après 21 jours d'administration de 300mg de millepertuis trois fois par jour. L'étude a montré un effet non significatif de l'extrait standardisé de millepertuis (0,3 % d'hypéricine) sur le CYP2C9. Bien que le millepertuis puisse influencer le métabolisme médié par le CYP2C9 de l'ibuprofène, aucun effet significatif sur l'AUC (aire sous la courbe) ou la Cmax (concentration maximale) n'a été observé. La diminution du temps de résidence moyen pourrait être due à une clairance accrue, une absorption plus rapide ou une distribution altérée de l'énantiomère S-(+)-ibuprofène.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hyperforin, hypericin, biapigenin",
+            "value": "hyperforin, hypericin, biapigenin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "standardized extract (0.3% hypericin)",
+            "value": "standardized extract (0.3% hypericin)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "None",
+            "error": true
+        },
+        "Commercial names": {
+            "initial_value": "Advil",
+            "value": "Advil",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "IBUPROFEN",
+            "value": "IBUPROFEN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP2C9",
+            "value": "CYP2C9",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Lack of standardisation",
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors:"
+}

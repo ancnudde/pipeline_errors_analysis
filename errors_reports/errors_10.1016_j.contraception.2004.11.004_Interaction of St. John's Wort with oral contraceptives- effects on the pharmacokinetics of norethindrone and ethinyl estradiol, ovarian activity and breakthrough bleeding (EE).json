@@ -1,0 +1,70 @@
+{
+    "doi": "10.1016/j.contraception.2004.11.004",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 16 sujets recevant 300mg 3 fois/j pdt 28 jours d'extrait de millepertuis. Prise de contraceptif oral. Réduction de 14% (p=0,0016) de l'AUC de l'éthinylestradiol. Induction du CYP3A4.",
+    "english_summary": "AA single-blind clinical study was conducted on 16 healthy women of reproductive age with no medical contraindications to hormonal contraception. The trial followed a sequential design, comparing a low-dose oral contraceptive (20 µg ethinyl estradiol and 1 mg norethindrone acetate) with a placebo for two cycles of 28 days), followed by the contraceptive combined with St. John’s Wort (300 mg three times daily, alcoholic extract—standardized to 0.3% hypericin and containing 3.7% hyperforin) for two additional cycles. The study demonstrated a significant effect of St. John’s Wort on the AUC of ethinyl estradiol and norethindrone with a reduction in AUC of 13-15% compared to placebo. This shows that St. John’s wort would thus increase the metabolism of norethindrone and ethinyl estradiol. St. John’s Wort induces CYP3A4. In addition, the study shows an effect of St. John’s wort on breakthrough bleeding, follicular growth, and ovulation, which can lead to a risk of unintended pregnancy.",
+    "french_summary": "Une étude clinique en simple aveugle a été menée auprès de 16 femmes en bonne santé en âge de procréer, sans contre-indications médicales à la contraception hormonale. L'essai suivait un schéma séquentiel, comparant un contraceptif oral à faible dose (20 µg ethinyl estradiol et 1 mg norethindrone acetate) à un placebo pendant deux cycles de 28 jours, puis le contraceptif associé au millepertuis (300 mg trois fois par jour, l'extrait alcoolique standardisé à 0,3 % d'hypéricine et contenant 3,7 % d'hyperforine) pendant deux cycles supplémentaires. L'étude a démontré un effet significatif du millepertuis sur l'AUC de l'ethinyl estradiol et du norethindrone avec une reduction de l'AUC de 13-15% en comparaison avec le placebo. Cela montre que le millepertuis augmenterait ainsi le métabolisme du noréthindrone et de l'éthinylestradiol. Le millepertuis induit le CYP3A4. De plus, l'étude montre un effet du millepertuis sur une augmentation des saignements interutérins, la croissance folliculaire ou encore l'ovulation pouvant mener à un risque de grossesse non désirée.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hypericin, Hyperforin",
+            "value": "Hypericin, Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Alcoholic extract, standardized to 0.3% hypericin and containing 3.7% hyperforin",
+            "value": "Alcoholic extract, standardized to 0.3% hypericin and containing 3.7% hyperforin",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Loestrin 1/20",
+            "value": "Loestrin 1/20",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "ETHINYLESTRADIOL",
+            "value": "ETHINYLESTRADIOL",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "active",
+            "value": "NA",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Lack of standardisation",
+        "Incongruent conclusions and content in summary"
+    ],
+    "other_errors": "Other errors: mauvaise conclusion de l'étude ( l'étude n'étudie pas l'effet sur le CYP3A4), détails en trop, manque d'information dans la conclusion. espèce incomplète, pas de lien direct fait entre le CYP3A4 et la ETHINYLESTRADIOL"
+}

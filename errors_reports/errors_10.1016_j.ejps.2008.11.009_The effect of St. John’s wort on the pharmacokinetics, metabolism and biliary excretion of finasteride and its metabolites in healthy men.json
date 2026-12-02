@@ -1,0 +1,67 @@
+{
+    "doi": "10.1016/j.ejps.2008.11.009",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 15 hommes sains recevant 5mg de finastéride et 300mg 2 fois/jour de millepertuis (comprimé d'extrait) durant 2 semaines. Diminution de l'AUC, de la Cmax, augmentation des rapports CL/F et V/F de la finastéride. Pour la carboxyfinastéride pas de changement de l'AUC, mais augmentation de la Cmax et diminution de t1/2.",
+    "english_summary": "An open-label clinical study was conducted in 12 healthy male volunteers, through a 5mg finasteride administration before and after 14 days of St. John's Wort treatment. The study demonstrated a significant effect of St. John’s Wort extract (300 mg twice daily, standardized to 4% hyperforin) on CYP3A4. St. John’s Wort induces CYP3A4 enzyme expression, leading to increased metabolism of finasteride. This results in decreased plasma concentrations of finasteride and altered pharmacokinetics of its metabolite, carboxy-finasteride.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 12 volontaires masculins en bonne santé, via une administration de finastéride 5mg avant et après 14 jours de traitement par le millepertuis. L'étude a montré un effet significatif de l'extrait de millepertuis (300 mg deux fois par jour, standardisé à 4 % d'hyperforine) sur le CYP3A4. Le millepertuis induit l'expression de l'enzyme CYP3A4, entraînant une augmentation du métabolisme du finastéride. Cela se traduit par une diminution des concentrations plasmatiques de finastéride et une altération de la pharmacocinétique de son métabolite, la carboxy-finastéride.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract (300 mg b.i.d, 4% hyperforin)",
+            "value": "Extract (300 mg b.i.d, 4% hyperforin)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Proscar",
+            "value": "Proscar",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "FINASTERIDE",
+            "value": "FINASTERIDE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: Missing condition from the study, absence de la dose du médicament, espèce incomplète"
+}

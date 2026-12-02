@@ -1,0 +1,69 @@
+{
+    "doi": "10.1067/mcp.2000.111530",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 8 hommes sains recevant 200-400mg/jour de carbamazépine et 300mg 3 fois/jour de millepertuis (comprimé d'extrait) pdt 2 semaines. Pas d'effet sur l'AUC et le Cmax de la carbamazépine et de la 10-11 époxide carbamazépine.",
+    "english_summary": "A clinical study was conducted in eight healthy volunteers (five men, three women). The subjects received carbamazepine in escalating doses (100mg twice daily, 200mg twice daily, 400mg once daily) for 21 days, followed by co-administration of carbamazepine (400mg once daily) St. John’s Wort (300mg three times daily) for 14 days. The study showed a non-significant effect of a standardized St. John’s Wort tablet (0.3% hypericin) on CYP3A4, there was not significants effets on carbamazepine AUC and Cmax. Although St. John’s Wort is known to induce CYP3A4, it did not further induce carbamazepine metabolism, likely because carbamazepine’s autoinduction had already maximized CYP3A4 activity. Additionally, carbamazepine may increase the clearance of hyperforin, thereby attenuating the inducing effects of St. John’s Wort.",
+    "french_summary": "Une étude clinique a été menée auprès de huit volontaires sains (cinq hommes, trois femmes). Les sujets ont reçu de la carbamazépine à doses croissantes (100mg 2x/j, 200mg 2x/j, 400mg 1x/j) pendant 21 jours, suivie d’une co-administration de carbamazépine (400mg 1x/j) de millepertuis pendant 14 jours. L’étude a montré un effet non significatif d’un comprimé standardisé de millepertuis (0,3 % d’hypéricine) sur le CYP3A4, pas d'effet significatif sur l'AUC et Cmax. Bien que le millepertuis soit connu pour induire le CYP3A4, il n’a pas induit davantage le métabolisme de la carbamazépine, probablement parce que l’auto-induction de la carbamazépine avait déjà maximisé l’activité du CYP3A4. De plus, la carbamazépine pourrait augmenter la clairance de l’hyperforine, atténuant ainsi les effets inducteurs du millepertuis.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s Wort",
+            "value": "St John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hypericin, hyperforin",
+            "value": "hypericin, hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "standardized tablet (0.3% hypericin)",
+            "value": "standardized tablet (0.3% hypericin)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Tegretol",
+            "value": "Tegretol",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "CARBAMAZEPINE",
+            "value": "CARBAMAZEPINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate/ auto-induction",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: manque de posologie du médicament et de la plante, Herb : nom de l'espèce incomplète, Drug: effet du médicament incomplète"
+}

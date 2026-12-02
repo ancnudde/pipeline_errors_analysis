@@ -1,0 +1,69 @@
+{
+    "doi": "10.1016/j.clpt.2003.12.012",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude sur 8 volontaires sains recevant du vérapamil en perfusion avant et après 14 jours de millepertuis. Diminution de la biodisponibilité du vérapamil (énantiomères R et S) (diminution de l'ASC et de la Cmax de l'ordre de 80%) après des administrations répétées de millepertuis. Induction du métabolisme par le CYP 3A4, principalement intestinal.",
+    "english_summary": "A clinical study was conducted in eight healthy male volunteers, two-phase study: control phase (jejunal single-pass perfusion of R-/S-verapamil, 120mg/L for 100 minutes) and treatment phase with St. John’s wort 300 mg three times a day for 14 days then the verapamil with the same procedures as in the control phase. The study demonstrated a significant effect of oral administration of St. John’s wort extract on CYP3A4. This induced first-pass metabolism by CYP3A4, predominantly in the gut epithelium, leading to decreased plasma concentrations of verapamil enantiomers. Indeed, the value of AUC for R and S verapamil decrease by 78% and 80%, the Cmax decrease by 76% and 78%. the AUC of R and S Norverapamil decrease by 51% ans 63%.",
+    "french_summary": "Une étude clinique a été menée auprès de huit volontaires masculins en bonne santé (étude en deux phases : phase témoin (perfusion jéjunale en un seul passage de R-/S-verapamil, 120mg/L pendant 100 minutes) et phase de traitement avec du millepertuis 300 mg trois fois par jour pendant 14 jours puis le vérapamil avec les mêmes procédures que dans la phase de contrôle. L'étude a démontré un effet significatif de l'administration orale d'extrait de millepertuis sur le CYP3A4. Cela a induit le métabolisme de premier passage par le CYP3A4, principalement dans l'épithélium intestinal, entraînant une diminution des concentrations plasmatiques des énantiomères du vérapamil. En effet, la valeur de l’AUC pour le vérapamil R et S diminue de 78 % et 80 %, celle de la Cmax diminue de 76 % et 78 %. l’AUC de R et S Norverapamil diminue de 51 % et 63 %.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hyperforin",
+            "value": "hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "oral administration of extract (300 mg, 3 times a day for 14 days)",
+            "value": "oral administration of extract, 3% to 6% hyperforin (300 mg, 3 times a day for 14 days,)",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Verapamil",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "VERAPAMIL",
+            "value": "VERAPAMIL",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease of drug levels",
+            "value": "substrate",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: posologie du verapamil incomplète, precision au niveau du protocole, manque les résultats de l'étude. Herb : espèce incomplète, préparation incomplète. Drug :  nom commerciale non présent dans l'étude. "
+}

@@ -1,0 +1,70 @@
+{
+    "doi": "10.1177/0091270006291623",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique sur 12 sujets recevant 300mg 3 fois/jour pdt 14 jours de millepertuis en comprimés. Diminution de 51% (p<0.01) de la Cmax et de 61% (p<0.01) de l'AUC de l'ivabradine. Induction du CYP3A4",
+    "english_summary": "A clinical open-label study was conducted in 12 healthy male and female volunteers. The study involved a single oral dose of ivabradine (10 mg), followed by administration of Hypericum perforatum (300 mg orally, three times a day) for 14 days, with co-administration of ivabradine and Hypericum perforatum on the last day. The study demonstrated a significant effect of oral administration of St. John's Wort on CYP3A4. Hypericum perforatum induces CYP3A4, which accelerates the metabolism of ivabradine and main its active metabolite (S18982), thereby reducing their plasma concentration and Cmax.",
+    "french_summary": "Une étude clinique a été menée auprès de 12 volontaires sains, hommes et femmes. L'étude comprenait une dose orale unique d'ivabradine (10 mg), suivie de l'administration d'Hypericum perforatum (300 mg par voie orale, trois fois par jour) pendant 14 jours, avec une co-administration d'ivabradine et d'Hypericum perforatum le dernier jour. L'étude a démontré un effet significatif de l'administration orale de millepertuis sur le CYP3A4. Hypericum perforatum induit le CYP3A4, ce qui accélère le métabolisme de l'ivabradine et de son métabolite actif principale(S18982), réduisant ainsi leur concentration plasmatique et leur Cmax. ",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John's Wort",
+            "value": "St John's Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin, Hypericin",
+            "value": "Hyperforin, Hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Oral administration of 300 mg tablets, 3 times a day for 14 days",
+            "value": " extract of St John’s wort (Jarsin, 300-mg tablets)",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Procoralan",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "IVABRADINE",
+            "value": "IVABRADINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score",
+        "Lack of standardisation"
+    ],
+    "other_errors": "Other errors: un peu de détail en trop, conclusion incomplète. Herb : espèce incomplète, préparation non correct. Drug : pas de nom commerciale mentionné "
+}

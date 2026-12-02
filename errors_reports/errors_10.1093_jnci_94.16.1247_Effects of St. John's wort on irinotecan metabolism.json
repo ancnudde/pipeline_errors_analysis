@@ -1,0 +1,70 @@
+{
+    "doi": "10.1093/jnci/94.16.1247",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude randomisée en cross over sur 5 patients traités par irinotécan (350mg/m2 toutes les 3 semaines) avec ou non du millepertuis Diminution des concentrations plasmatiques du métabolite actif de l'irinotécan (SN-38) chez les patients recevant du millepertuis Possible diminution de l'effet de l'irinotécan. Eviter l'association",
+    "english_summary": "An open-label clinical study was conducted in five cancer patients (with colorectal, lung, or sarcoma cancers). The study compared irinotecan (administered once every 3 weeks as a 90-minute continuous IV infusion at a dose of 350 mg/m2) metabolism with and without St. John's Wort (SJW) coadministration in a crossover design. The results demonstrated a significant effect of St. John's Wort oral tablets (300 mg, three times daily for 18 days) on CYP3A4. St. John's Wort induces the expression of CYP3A4, which accelerates the metabolism of SN-38, the active metabolite of irinotecan, thereby reducing the AUC by 42% of SN-38.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de cinq patients atteints de cancer (cancers colorectal, pulmonaire ou sarcome). L'étude a comparé le métabolisme de l'irinotécan (administration 1 fois toute les 3 semaines, IV continue pendant 90min, dose de 350mg/m2) avec et sans coadministration de millepertuis (SJW) dans un schéma croisé. Les résultats ont démontré un effet significatif des comprimés oraux de millepertuis (300 mg, trois fois par jour, pendant 18jours) sur le CYP3A4. Le millepertuis induit l'expression du CYP3A4, ce qui accélère le métabolisme du SN-38, le métabolite actif de l'irinotécan, réduisant ainsi l'AUC de 42% du SN-38.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John's Wort",
+            "value": "St. John's Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin, (pseudo)hypericin",
+            "value": "Hyperforin",
+            "error": true
+        },
+        "Preparation": {
+            "initial_value": "Oral tablet (300 mg, three times daily)",
+            "value": "Oral tablet",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Camptosar",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "IRINOTECAN",
+            "value": "IRINOTECAN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Lack of standardisation",
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: nom de l'espèce incomplet, posologie de la plante incomplète, pas de posologie du médicament, conclusion incomplète ( confusion médicament-métabolite et manque de données)"
+}

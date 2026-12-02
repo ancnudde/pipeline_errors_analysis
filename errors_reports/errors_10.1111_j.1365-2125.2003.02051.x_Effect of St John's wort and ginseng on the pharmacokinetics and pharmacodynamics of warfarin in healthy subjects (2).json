@@ -1,0 +1,67 @@
+{
+    "doi": "10.1111/j.1365-2125.2003.02051.x",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique randomisée en crossover sur 12 sujets recevant 1000mg 3 fois/j pdt 14 jours de millepertuis (Comprimé de l'extrait sec correspondant à 1g d'hypericum perforatum, 0.825mg d'hypericine, 12.5mg d'hyperforine). Réduction de 27% (p<0.05) de l'AUC de la S-warfarine, réduction de 23% (p<0.05) de l'AUC de la R-warfarine modifiant de manière notable la clairance de la S- et R- warfarine respectivement de 29% (p<0.05) et 23% (p<0.05). Induction du CYP1A2 et/ou CYP3A4 et CYP2C9.",
+    "english_summary": "An open-label clinical study was conducted in 12 healthy male subjects. The study was a three-way crossover design involving: warfarin alone ( 1 take of 25mg), warfarin after 14 days of pretreatment with St. John’s wort (1 tablet 3 times daily), and warfarin after 7 days of pretreatment with ginseng (2 capsules 3 times daily). The study demonstrated a significant effect of St. John’s wort extract on CYP3A4. St. John’s wort induces the activity of CYP3A4, which metabolizes R-warfarin, leading to increased clearance and reduced plasma concentrations of R-warfarin. However, INR and platelet aggregation were not modified in the presence of St. John’s wort.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 12 sujets masculins en bonne santé. L'étude était conçue selon un schéma croisé à trois voies incluant : la warfarine seule (1 prise de 25mg), la warfarine après 14 jours de prétraitement avec du millepertuis (1 comprimé 3x/j), et la warfarine après 7 jours de prétraitement avec  du ginseng (2 capsules 3x/j).L'étude a démontré un effet significatif de l'extrait de millepertuis sur le CYP3A4. Le millepertuis induit l'activité du CYP3A4, qui métabolise la R-warfarine, entraînant une clairance accrue et des concentrations plasmatiques réduites de R-warfarine. Cependant l'INR et l'aggregation plaquettaire non pas été modifiés en présence de millepertuis. ",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hyperforin, hypericin",
+            "value": "hyperforin, hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "standardized dry extract from flowering herb top",
+            "value": "standardized dry extract equivalent to 1 g Hypericum perforatum flowering herb top, 0.825 mg hypericin and 12.5 mg hyperforin; Batch 1331–2",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "FLOWERING TOP",
+            "value": "FLOWERING TOP",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Coumadin",
+            "value": "Coumadin",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "WARFARIN",
+            "value": "WARFARIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease of drug levels",
+            "value": "substrate",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: détails non relevants, pas de dose ni de la plante ni du médicament, conclusion incomplète. Herb : espèce incomplète, préparation incomplète. Drug : Effet mal mentionnée "
+}

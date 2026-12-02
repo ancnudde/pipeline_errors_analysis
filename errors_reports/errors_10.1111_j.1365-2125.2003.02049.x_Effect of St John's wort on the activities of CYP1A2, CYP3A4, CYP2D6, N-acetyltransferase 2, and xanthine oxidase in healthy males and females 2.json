@@ -1,0 +1,69 @@
+{
+    "doi": "10.1111/j.1365-2125.2003.02049.x",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": false
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique randomisée sur 16 sujets recevant 300mg 3 fois/jour pdt 14 jours de millepertuis (extrait contenant 900microgramme d'hypericine). Augmentation de 85% du rapport 6-béta-cortisol/cortisol urinaire. Induction du CYP3A4",
+    "english_summary": "A clinical study was conducted in 16 healthy non-smoking male and female subjects. All participants received St. John’s Wort extract (300 mg, three times daily) for 14 days, the endogenous cortisol was measured before and after taking St. John’s wort.The study demonstrated a significant effect of St. John’s Wort extract on CYP3A4. St. John’s Wort induces CYP3A4 activity, leading to increased metabolism of endogenous cortisol by 85% (6OHC/C ratio).",
+    "french_summary": "Une étude clinique a été menée auprès de 16 sujets sains non-fumeurs, hommes et femmes. Tous les participants ont reçu un extrait de millepertuis (300 mg, trois fois par jour) pendant 14 jours, le cortisol endogène à été mesuré avant et après la prise de millepertuis. L’étude a démontré un effet significatif de l’extrait de millepertuis sur le CYP3A4. Le millepertuis induit l’activité du CYP3A4, entraînant une augmentation du métabolisme du cortisol endogène de 85% (6OHC/C ratio).",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hypericin",
+            "value": "Hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract (Jarsin® 300; 300 mg three times daily)",
+            "value": "Extract (Jarsin® 300; 300 mg three times daily)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Cortisol (endogenous)",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "HYDROCORTISONE",
+            "value": "CORTISOL",
+            "error": true
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: il manque les médicaments pris et leur posologie, conclusion un peu incomplète. Drug : cortisol endogène pas un médicament"
+}

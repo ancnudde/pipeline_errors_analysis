@@ -1,0 +1,67 @@
+{
+    "doi": "10.1007/s40262-013-0102-5",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "NA - Aucune étude et cas clinique répertorié.",
+    "english_summary": "An open-label clinical study was conducted in 10 cancer patients, for whom treatment with docetaxel was considered to have potential therapeutic benefit. The study compared docetaxel (IV 135mg) pharmacokinetics before and after 14 days of St. John’s Wort supplementation (300 mg three times daily). \nThe results demonstrated a significant effect of St. John’s Wort dry extract, standardized to 0.36–0.84 mg hypericin and 9–19 mg hyperforin, on the docetaxel metabolism. St. John’s Wort induces CYP3A4 through the activation of the pregnane X receptor (PXR) by hyperforin, leading to increased metabolism and clearance of docetaxel. Indeed, AUC was reduced from 3,035 ng⋅h/ml to 2,682 ng⋅h/ml, Clearance increased from 47,2L/h to 53,7L/h after the St. John’s Wort treatment. However, T1/2 and Cmax However, T1/2 and Cmax did not undergo statistically significant changes.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 10 patients atteints de cancer, pour lesquels un traitement par docétaxel était considéré comme potentiellement bénéfique sur le plan thérapeutique. L'étude a comparé la pharmacocinétique du docétaxel (IV 135mg) avant et après 14 jours de supplémentation en millepertuis (300 mg trois fois par jour). \nLes résultats ont montré un effet significatif de l'extrait sec de millepertuis, standardisé à 0,36–0,84 mg d'hypéricine et 9–19 mg d'hyperforine, sur le métabolisme du docétaxel . Le millepertuis induit le CYP3A4 via l'activation du récepteur X des prégnanes (PXR) par l'hyperforine, entraînant une augmentation du métabolisme et de la clairance du docétaxel. En effet, l’AUC a été réduite de 3 035 ng⋅h/ml à 2 682 ng⋅h/ml, la clairance étant augmentée de 47,2 L/h à 53,7 L/h après le traitement de millepertuis. Cependant, le T1/2 et la Cmax n’ont pas subi de changements statistiquement significatifs.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s Wort",
+            "value": "St John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hyperforin",
+            "value": "hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "dry extract standardized to 0.36–0.84 mg hypericin and 9–19 mg hyperforin",
+            "value": "dry extract standardized to 0.36–0.84 mg hypericin and 9–19 mg hyperforin",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Taxotere",
+            "value": "Taxotere",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "DOCETAXEL",
+            "value": "DOCETAXEL",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: détails en trop dans la description des modalités de l'étude, manque dosage médicament, conclusion incomplète manque de données (résultats de l'étude), mauvaise conclusion de l'étude. Herb : espèce incomplète"
+}

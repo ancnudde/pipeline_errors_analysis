@@ -1,0 +1,71 @@
+{
+    "doi": "10.1016/S0140-6736(99)05712-8",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude sur 8 volontaires sains recevant de l'indinavir (4 doses à 800mg) suivies de 14 jours de millepertuis (300mg 3 fois par jour) Diminution de l'AUC et des concentrations plasmatiques d'indinavir",
+    "english_summary": "An open-label clinical study was conducted in eight healthy volunteers, the trial involved taking indinavir (4 times 1 dose of 800mg at 8-hour intervals) with and without prior intake of St. John’s wort (300mg three times a day, for 14 days). The study demonstrated a significant effect of standardized St John’s wort extract (0.3% hypericin) on indinavir as it induced a reduction of 57% on average in indinavir AUC, Cmax was also reduced. Induction of CYP3A4 by St. John’s wort may be responsible for the pharmacokinetic modification of indinavir, potential effects on P-glycoprotein cannot be excluded.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de huit volontaires sains, l'étude implique la prise d'indinavir (4 fois 1 prise 800mg à intervalle de 8h) avec et sans la prise au préalable de millepertuis (300mg trois fois par jour, pendant 14 jours). L’étude a montré un effet significatif de l’extrait standardisé de millepertuis (0,3 % d’hypéricine) sur l'indinavir car il a induit une reduction d'en moyenne 57% de l'AUC de l'indinavir, la Cmax a elle aussi été réduite. L'induction du CYP3A4 par le millepertuis serait responsable des modifications pharmacocinétiques de l'indinavir, les effets potentiels sur la P-glycoprotéine ne peuvent être exclus.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "hypericin",
+            "value": "hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "standardised extract (0.3% hypericin)",
+            "value": "standardised extract (0.3% hypericin)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Crixivan",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "INDINAVIR",
+            "value": "INDINAVIR",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score",
+        "Lack of standardisation",
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: Informations futiles, conclusion mal exprimée car manque de donnés expérimentales, manque de posologie pour le médicament et la plante. Herb: espèce incomplète. Drug : pas de nom commerciale mentionné dans l'étude"
+}

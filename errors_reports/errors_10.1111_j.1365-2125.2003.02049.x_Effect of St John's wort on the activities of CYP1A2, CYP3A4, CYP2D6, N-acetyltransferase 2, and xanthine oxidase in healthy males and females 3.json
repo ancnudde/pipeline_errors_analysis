@@ -1,0 +1,69 @@
+{
+    "doi": "10.1111/j.1365-2125.2003.02049.x",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "5 études cliniques ont été réalisées à différents dosages (300mg 3fois/j pdt 4 j, 300mg 3 fois/j pdt 14j, 3x300mg 1 fois/j pdt 2j, 300mg 3 fois/j pdt 14j, 300mg 3 fois/j pdt 14j, 300mg 3 fois/j pdt 28j) d'extrait de millepertuis (dosé à 0.3%, 0.12% et 900 microg d'hypericine) pour en conclure qu'il n'y avait aucun effet sur la pharmacocinétique du dextromethorphane. Aucun effet sur CYP2D6.",
+    "english_summary": "A clinical study was conducted in 16 healthy non-smoking male and female subjects. All participants received St. John’s Wort extract (300 mg, three times daily) for 14 days, then a single dose en 200mg of caffein and a single dose of 25mg of dextromethorphan. The study demonstrated a significant effect of St. John’s Wort extract on CYP3A4. St. John’s Wort induces CYP3A4 activity especially among women, thereby increasing the metabolism of dextromethorphan to 3-methoxymorphinan (3MM/DMO ratio).",
+    "french_summary": "Une étude clinique a été menée auprès de 16 sujets sains non-fumeurs, hommes et femmes. Tous les participants ont reçu un extrait de millepertuis (300 mg, trois fois par jour) pendant 14 jours, puis une dose de 200mg de caféine et une dose de 35mg de dextromethorphane. L'étude a démontré un effet significatif de l'extrait de millepertuis sur le CYP3A4. Plus précisément, le millepertuis induit l'activité du CYP3A4 en particulier chez les femmes, augmentant ainsi le métabolisme du dextrométhorphane en 3-méthoxymorphinane (3MM/DMO ratio).",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hypericin",
+            "value": "Hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract (Jarsin® 300; 300 mg three times daily)",
+            "value": "Extract (Jarsin® 300; 300 mg three times daily)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Dextromethorphan",
+            "value": "Bexin",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "DEXTROMETHORPHAN",
+            "value": "DEXTROMETHORPHAN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: il manque les médicaments pris et leur posologie, conclusion un peu incomplète. Herb : espèce incomplète. Drug : nom commercial incorrect "
+}

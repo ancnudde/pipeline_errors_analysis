@@ -1,0 +1,67 @@
+{
+    "doi": "10.1177/089198879901200103",
+    "checks": {
+        "target": true,
+        "study": false,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "",
+    "english_summary": "A clinical study was conducted on five elderly patients taking prescription antidepressants who added St. John's Wort to their regimen. This case series reported adverse interactions between St. John's Wort and prescription antidepressants in elderly patients. The study demonstrated a significant effect of St. John's Wort extract on serotonin receptors. St. John's Wort inhibits serotonin reuptake, and when taken with paroxetine, another SSRI, it can lead to excessive serotonergic activity, resulting in serotonin syndrome symptoms such as lethargy and sedation.",
+    "french_summary": "Une étude clinique a été menée sur cinq patients âgés prenant des antidépresseurs sur ordonnance et qui ont ajouté du millepertuis à leur traitement. Cette série de cas a rapporté des interactions indésirables entre le millepertuis et les antidépresseurs sur ordonnance chez les patients âgés. L'étude a démontré un effet significatif de l'extrait de millepertuis sur les récepteurs de la sérotonine. Le millepertuis inhibe la recapture de la sérotonine, et lorsqu'il est pris avec la paroxétine, un autre ISRS, cela peut entraîner une activité sérotoninergique excessive, provoquant des symptômes du syndrome sérotoninergique tels que la léthargie et la sédation.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John's Wort",
+            "value": "St. John's Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "Hypericum perforatum",
+            "value": "Hypericum perforatum",
+            "error": false
+        },
+        "Active molecule": {
+            "initial_value": "Hypericin, Hyperforin",
+            "value": "Hypericin, Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract",
+            "value": "Extract",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "agonist",
+            "value": "agonist",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Paxil",
+            "value": "Paxil",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "PAROXETINE",
+            "value": "PAROXETINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "increase",
+            "value": "increase",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "Serotonin_Receptors",
+            "value": "Serotonin_Receptors",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: 5 case report différents \"Wrong article type in triage step\""
+}

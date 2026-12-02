@@ -1,0 +1,69 @@
+{
+    "doi": "10.1016/S0140-6736(99)05712-8",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "",
+    "english_summary": "An open-label clinical study was conducted in eight healthy volunteers (HIV-negative) non-smokers, had no recent use of St John’s wort, no history of indinavir allergy, were not pregnant or lactating, were not taking any concomitant CYP450-metabolized drugs, and had no malabsorption issues (Comparison of indinavir pharmacokinetics alone and after 14 days of St John’s wort administration). The study demonstrated a significant effect of standardized St John’s wort extract (LI160, Jarsin®) on CYP3A4. St John’s wort induces the CYP3A4 enzyme, increasing the metabolism of ciclosporin and thereby reducing its plasma concentrations, which can lead to acute transplant rejection.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de huit volontaires sains, séro négatifs pour le VIH, non-fumeurs, n’ayant pas utilisé récemment du millepertuis, sans antécédent d’allergie à l’indinavir, non enceintes ou allaitantes, ne prenant aucun médicament métabolisé par le CYP450 et sans problèmes de malabsorption (Comparaison de la pharmacocinétique de l’indinavir seul et après 14 jours d’administration de millepertuis). L’étude a montré un effet significatif de l’extrait standardisé de millepertuis (LI160, Jarsin®) sur le CYP3A4. Le millepertuis induit l’enzyme CYP3A4, augmentant le métabolisme de la ciclosporine et réduisant ainsi ses concentrations plasmatiques, ce qui peut entraîner un rejet aigu de greffe.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "perforatum",
+            "error": false
+        },
+        "Active molecule": {
+            "initial_value": "hypericin",
+            "value": "hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "standardised extract (LI160, Jarsin®)",
+            "value": "standardised extract (LI160, Jarsin®)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Sandimmune/Neoral",
+            "value": "Sandimmune/Neoral",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "CICLOSPORIN",
+            "value": "CICLOSPORIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: \"Wrong article type in triage step\", case report, article incomplet "
+}

@@ -1,0 +1,67 @@
+{
+    "doi": "10.2165/00002512-200522060-00006",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique randomisée sur 12 sujets recevant 300mg 3 fois/jour pdt 28 jours d'hypericum perforatum (dosé à 0,3% d'hypericine). Augmentation de 26% (p=0,006) du rapport 6-hydroxychlorzoxazone/chlorzoxazone dans le sérum. Induction du CYP2E1.",
+    "english_summary": "An open-label clinical study was conducted in 12 healthy elderly volunteers. Each subject received four botanical supplements (St. John’s wort 300 mg three times daily standardized to 0.3% hypericin, garlic oil 500 mg three times daily, Panax ginseng 500 mg three times daily\nstandardized to 5% ginsenosides, and Ginkgo biloba 60 mg four times daily standardized to 24% flavone glycosides and 6% terpene lactones) separately, in a randomized sequence, with each supplementation period lasting 28 days, followed by a 30-day washout period. Probe drug cocktails of midazolam 8mg, caffeine 100mg, chlorzoxazone 500mg, and debrisoquine 5mg were administered before and at the end of supplementation. The study demonstrated a significant effect of standardized St. John’s wort extract (0.3% hypericin) on CYP2E1. St. John’s wort induces CYP2E1, potentially through mechanisms other than SXR-mediated induction, such as ligand interactions with other transcription factors or post-translational enzyme stabilization.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 12 volontaires âgés en bonne santé. Chaque sujet a reçu quatre suppléments botaniques (millepertuis 300mg 3 fois par jour standardisé à 0,3% en hypericine, huile d'ail 500mg 3 fois par jour, Panax ginseng 500mg 3 fois par jour standardisée à 5% de ginsenosides et Ginkgo biloba 60mg 4 fois par jour standardisé à 24% de flavones glycoside et 6% de lactones terpéniques) séparément, dans une séquence aléatoire, chaque période de supplémentation a duré 28 jours, suivie d'une période de washout de 30 jours. Un mélange de midazolam 8 mg, caféine 100 mg, chlorzoxazone 500 mg, and debrisoquine 5mg a été administré avant et après la supplémentation. L'étude a montré un effet significatif de l'extrait standardisé de millepertuis (0,3 % d'hypericine) sur le CYP2E1. Le millepertuis induit le CYP2E1, potentiellement par des mécanismes autres que l'induction médiée par le SXR, peut-être en tant que ligand d'autres facteurs de transcription ou via une stabilisation enzymatique post-traductionnelle.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s Wort",
+            "value": "St John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Standardized extract (0.3% hypericin)",
+            "value": "Standardized extract (0.3% hypericin)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Chlorzoxazone",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "CHLORZOXAZONE",
+            "value": "CHLORZOXAZONE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP2E1",
+            "value": "CYP2E1",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: il manque les doses et posologies des plantes ainsi que des médicaments, le nom de l'espèce est incomplet, Missing condition from the\nstudy : le déroulé de l'étude n'est pas correctement exprimé, manque de fluidité dans la traduction, pas de nom commercial "
+}

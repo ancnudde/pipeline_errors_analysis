@@ -1,0 +1,70 @@
+{
+    "doi": "10.1111/j.1365-2125.2003.02049.x",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "6 études cliniques randomisées ont été réalisées à différents dosages (240mg 2fois/j pdt 10 j, 300mg 3 fois/j pdt 14j, 3x300mg 1 fois/j pdt 2j, 300mg 3 fois/j pdt 14j, 300mg 3 fois/j pdt 14j, 300mg 3 fois/j pdt 28j) pour en conclure qu'il n'y avait aucun effet sur la pharmacocinétique de la caféine. Aucun effet sur CYP1A2.",
+    "english_summary": "A clinical study was conducted in 16 healthy non-smoking male and female subjects. All participants received St. John’s Wort extract (300 mg, three times daily) for 14 days, then a single dose en 200mg of caffein and a single dose of 25mg of dextromethorphan. \n\nCaffeine is a CYP1A2 substrate. The study demonstrated a slight increase in the ratio (AFMU+1MX+1MU)/17MU after the administration of St. John’s Wort, which cannot be considered significant. However, this increase appears to occur particularly in women, so most of the subjects who appeared to have an apparent induction of CYP1A2 caused by St. John’s Wort were female.",
+    "french_summary": "Une étude clinique a été menée auprès de 16 sujets sains non-fumeurs, hommes et femmes. Tous les participants ont reçu un extrait de millepertuis (300 mg, trois fois par jour) pendant 14 jours, puis une dose de 200mg de caféine et une dose de 35mg de dextromethorphane. \n\nLa caféine est substrat du CYP1A2. L’étude a démontré une légère augmentation du ratio (AFMU+1MX+1MU)/17MU après l'administration de millepertuis, celle-ci ne peut pas être considérée comme significative. Cependant, cette augmentation semble avoir lieu principalement chez les femmes, donc la plupart des sujets semblant présenter une induction apparente du CYP1A2 causée par le millepertuis étaient des femmes. ",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s Wort",
+            "value": "St. John’s Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hypericin",
+            "value": "Hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract (Jarsin® 300; 300 mg three times daily)",
+            "value": "Extract (Jarsin® 300; 300 mg three times daily)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Caffeine",
+            "value": "Caffeine",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "CAFFEINE",
+            "value": "CAFFEINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP1A2",
+            "value": "CYP1A2",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Incongruent conclusions and content in summary",
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: il manque les médicaments pris et leur posologie, conclusion de l'étude est mal comprise "
+}

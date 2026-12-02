@@ -1,0 +1,69 @@
+{
+    "doi": "10.1016/j.clpt.2004.01.014",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude randomisée en groupes parallèles versus placebo sur 96 sujets sains recevant de la digoxine et un extrait de millepertuis parmi 10 testés, de formulation et de dosage différents, pendant 14 jours. L'effet dépend de la composition de l'extrait et du dosage en hyperforine. Aucune modification PK si l'extrait ne contient pas d'hyperforine. Plus l'extrait est dosé en hyperforine, plus les paramètres PK de la digoxine sont fortement modifiés (diminution de l'ASC, de la Cmax et de Cmin). Possible induction de la glycoprotéine P.",
+    "english_summary": "A double-blind clinical study was conducted in 96 healthy male and female volunteers. A randomized, placebo-controlled, parallel-group study evaluating the pharmacokinetic interaction between various St. John’s wort formulations and doses for 14 days (0,5-4g per day from different formulations) with digoxin ( individualized maintenance doses) in healthy volunteers. \n\nThe study demonstrated a significant effect of St. John’s wort extract (LI 160, methanolic, 80% v/v) and of 4 g Hypericum powder with comparable hyperforin content on P-glycoprotein. This effect was due to the induction of intestinal P-glycoprotein by hyperforin, leading to decreased bioavailability of digoxin. Indeed, the AUC of digoxin with LI160 and Hypericum powder decreased by 24.8% and 26,6%, the Cmax by 37% and 38% respectively. However, 2 g powder without hyperforin, tea, juice, oil extract, hyperforin-free extract (Ze 117) or low daily doses of hyperforin-containing Hypericum powder (1 g, 0.5 g) had no significants interactions with digoxin.",
+    "french_summary": "Une étude clinique en double aveugle a été menée auprès de 96 volontaires sains, hommes et femmes. Une étude randomisée, contrôlée par placebo, en groupes parallèles évaluant l'interaction pharmacocinétique entre diverses formulations et doses de millepertuis pendant 14jour (0,5-4g par jour des différentes formulations) et la digoxine (doses d’entretien individualisées) chez des volontaires sains. \n\nL'étude a démontré un effet significatif de l'extrait de millepertuis (LI 160, méthanolique, 80 % v/v) et de 4 g de poudre d’Hypericum avec une teneur en hyperforine comparable sur glycoprotéine P. Cet effet était dû à l'induction de la glycoprotéine P intestinale par l'hyperforine, entraînant une diminution de la biodisponibilité de la digoxine. En effet, l’AUC de la digoxine avec LI160 et la poudre a diminué de 24,8 % et 26,6 %, la Cmax de 37 % et 38 % respectivement. Cependant, 2 g de poudre sans hyperforine, le thé, le jus, l'extrait huileux, l'extrait sans hyperforine (Ze 117) ou de faibles doses quotidiennes de poudre contenant de l’hyperforine (1 g, 0,5 g) n’ont eu aucunes interactions significatives avec la digoxine.\n\n",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Extract (LI 160, methanolic, 80% vol/vol)",
+            "value": "Extract (LI 160, methanolic, 80% vol/vol), tea, juice, oil extract, hyperforin-free extract (Ze 117), Hypericum powder (2g, 1 g, 0.5 g)",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "WHOLE PLANT",
+            "value": "NA",
+            "error": true
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Digacin mite",
+            "value": "Digacin mite",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "DIGOXIN",
+            "value": "DIGOXIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease of drug levels",
+            "value": "substrate",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "ABCB1",
+            "value": "ABCB1",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: le document à été séparée en 3 analyses --> je les ai rassemblés en un résumé, ça me semblait plus cohérent. Détail en trop et manque de détails dans la conclusion, pas de posologie. Herb : espèce incomplète, … Drug : effect "
+}

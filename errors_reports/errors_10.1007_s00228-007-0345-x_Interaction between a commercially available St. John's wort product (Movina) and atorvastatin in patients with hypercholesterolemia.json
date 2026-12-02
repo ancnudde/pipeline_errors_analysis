@@ -1,0 +1,70 @@
+{
+    "doi": "10.1007/s00228-007-0345-x",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Essai contrôlé, randomisé avec permutation, sur 16 patients traités par atorvastatine depuis au moins 3 mois (10-40mg/jour) et par millepertuis (600mg/jour pendant 1 mois). Augmentation significative des taux sanguins de LDL et du cholestérol total, sans modification des taux HDL et de triglicérides. Induction du CPY 3A4 et de glycoprotéine P.",
+    "english_summary": "An open-label clinical study was conducted in 16 patients with hypercholesterolemia on stable atorvastatin treatment (10–40 mg daily) for at least 3 months. The study included both men and women with comorbidities such as hypertension, diabetes mellitus, and a history of stroke or transient ischemic attack (TIA). The trial involved a crossover comparison of a St. John’s wort product (Movina, 300mg twice daily for 4 weeks) versus a multivitamin control (Vitamineral, for 4 weeks) in patients on stable atorvastatin therapy. The study demonstrated a significant increase in total cholesterol and in LDL cholesterol, whereas no change was observed in HDL cholesterol or in triglyceride. St. John’s wort induces CYP3A4 and P-glycoprotein, thereby reducing the plasma concentration and efficacy of atorvastatin, which is a substrate for both CYP3A4 and P-glycoprotein.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 16 patients atteints d'hypercholestérolémie sous traitement stable par atorvastatine (10–40 mg par jour) depuis au moins 3 mois. L'étude incluait des hommes et des femmes présentant des comorbidités telles que l'hypertension, le diabète sucré et des antécédents d'accident vasculaire cérébral (AVC) ou d'accident ischémique transitoire (AIT). Il s'agissait d'une comparaison croisée entre un produit à base de millepertuis (Movina, 300mg 2 fois par jour pendant 4 semaines) et un contrôle multivitaminé (Vitamineral pour 4 semaines) chez des patients sous traitement stable par atorvastatine. L'étude a montré un effet significatif du millepertuis sur l'atorvastatine, menant à une augmentation significative des taux sanguins de LDL et du cholestérol total, sans modification des taux HDL et de triglicérides. Le millepertuis induit le CYP3A4 et la P-glycoprotéine, réduisant ainsi la concentration plasmatique et l'efficacité de l'atorvastatine, qui est un substrat à la fois du CYP3A4 et de la P-glycoprotéine.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s wort",
+            "value": "St. John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin/Hypericin",
+            "value": "Hyperforin/Hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Commercial tablet preparation (Movina, 300 mg per tablet)",
+            "value": "Commercial tablet preparation (Movina, 300 mg per tablet)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Lipitor",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "ATORVASTATIN",
+            "value": "ATORVASTATIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease",
+            "value": "substrate",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Incongruent conclusions and content in summary",
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: Herb : nom de l'espèce incomplète, Drug : pas de nom commercial mentionné dans l'étude, effect pas correct. Manque de posologie pour la plante. Conclusion de l'étude mal comprise/ incomplète, manque de données."
+}

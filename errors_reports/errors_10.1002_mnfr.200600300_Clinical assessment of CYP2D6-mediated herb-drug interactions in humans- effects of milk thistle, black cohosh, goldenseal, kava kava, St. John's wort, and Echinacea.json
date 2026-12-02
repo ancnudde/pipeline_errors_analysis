@@ -1,0 +1,70 @@
+{
+    "doi": "10.1002/mnfr.200600300",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "2 études cliniques sur 12 et 18 sujets recevant respectivement 900mg 3 fois/jour pdt 28 jours d'extrait de racine d'hydrastis (pas de dosage précisé) et 1070mg d'extrait de racine d'hydratis (dosé à 24.1mg d'alcaloïdes d'isoquinoline par capsule). Réduction de 40% et 47% (p<0.05) de la débrosoquine urinaire. Inhibition de CYP2D6.",
+    "english_summary": "An open-label clinical study was conducted in 48 healthy young adults (extensive metabolizers of CYP2D6, non-smokers, not using prescription medications or botanical dietary supplements). This study was part of three separate studies evaluating the effects of six botanical extracts (milk thistle, black cohosh, goldenseal, kava kava, St. John's wort, and Echinacea) on CYP2D6 activity in healthy volunteers using the administration of debrisoquine 5mg before and after the 14 days of herbal treatment. The study demonstrated a significant effect of standardized goldenseal root extract (1070 mg, three times daily) on CYP2D6. Goldenseal extract and its principal isoquinoline alkaloids (berberine and hydrastine) inhibit CYP2D6-mediated metabolism, leading to decreased conversion of debrisoquine to 4-hydroxydebrisoquine. Indeed, after treatment with goldenseal the debrisoquine urinary recovery ratios decreased by almost 50%.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 48 jeunes adultes en bonne santé métaboliseurs extensifs du CYP2D6. Cette étude faisait partie de trois études distinctes évaluant les effets de six extraits botaniques (chardon-Marie, actée à grappes noires, hydraste du Canada, kava, millepertuis et échinacée) sur l'activité du CYP2D6 chez des volontaires sains et ce via l'administration de debrisoquine 5mg avant et après les 14 jours de traitement à base de plantes. L'étude a démontré un effet significatif de l'extrait standardisé de racine d'hydraste du Canada (1070 mg, trois fois par jour) sur le CYP2D6. L'extrait d'hydraste du Canada et ses principaux alcaloïdes isoquinoléiques (berbérine et hydrastine) inhibent le métabolisme médié par le CYP2D6, entraînant une diminution de la conversion de la débrisoquine en 4-hydroxydebrisoquine. En effet, après le traitement avec l'hydraste du Canada, le taux de récupération urinaire à la débrisoquine a diminué de presque 50%.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "Goldenseal",
+            "value": "Goldenseal",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "canadensis",
+            "value": "Hydrastis canadensis",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Isoquinoline alkaloids (hydrastine, berberine)",
+            "value": "Isoquinoline alkaloids (hydrastine, berberine)",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Standardized root extract (1070 mg, three times daily)",
+            "value": "Standardized root extract (1070 mg, three times daily)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "ROOT",
+            "value": "ROOT",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inhibitor",
+            "value": "inhibitor",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Debrisoquine",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "DEBRISOQUINE",
+            "value": "DEBRISOQUINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP2D6",
+            "value": "CYP2D6",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Inadequate description level",
+        "Lack of standardisation"
+    ],
+    "other_errors": "Other errors: Un peu de détail en trop, manque la mention du médicament et sa posologie dans l'introduction, manque de données dans la conclusion. Herb : espèce incomplète. Drug : pas de nom commercial mentionné dans l'étude. /!\\ 6 plantes on été analysé mais il y a seulement 1 résumé pour une seule plante, il en manque 5  "
+}

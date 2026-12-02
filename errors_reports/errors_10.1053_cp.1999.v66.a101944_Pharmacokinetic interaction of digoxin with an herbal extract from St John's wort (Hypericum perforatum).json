@@ -1,0 +1,69 @@
+{
+    "doi": "10.1053/cp.1999.v66.a101944",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude randomisée en groupes parallèles versus placebo en simple aveugle sur 25 sujets recevant 0,25mg de digoxine pendant 5 jours. Après 10 jours de traitement par millepertuis (900mg/jour) diminution de l'ASC de la digoxine de 25%. Par rapport au groupe placebo, diminution de la concentration résiduelle et de la Cmax de 33% et 26% respectivement. Possible induction de la glycoprotéine P.",
+    "english_summary": "A single-blind, placebo-controlled parallel clinical study was conducted in 25 healthy volunteers to investigate the interaction between Hypericum extract LI160 and digoxin. One group received digoxin (0,25mg daily) along with St. John’s Wort extract LI160 (300mg three\ntimes a day for ten days), while the parallel group received digoxin with a placebo. The study demonstrated a significant effect of dried Hypericum extract on ABCB1. Specifically, the St. John’s Wort extract induced P-glycoprotein (ABCB1), leading to increased efflux of digoxin into the intestinal lumen and reduced systemic availability. Indeed, the AUC of digoxin with taking St. John’s wort was reduced by 25% and its Cmax by 33% compared to digoxin alone.",
+    "french_summary": "Une étude clinique en simple aveugle, contrôlée par placebo et en groupes parallèles a été menée auprès de 25 volontaires sains afin d'étudier l'interaction entre l'extrait d'Hypericum LI160 et la digoxine (0,25mg par jour). Un groupe a reçu de la digoxine avec l'extrait de millepertuis LI160 (300mg trois fois par jour pendant 10jours), tandis que le groupe parallèle a reçu de la digoxine avec un placebo. L'étude a montré un effet significatif de l'extrait séché d'Hypericum sur l'ABCB1. Plus précisément, l'extrait de millepertuis a induit la P-glycoprotéine (ABCB1), entraînant une augmentation de l'efflux de digoxine dans la lumière intestinale et une réduction de sa disponibilité systémique. En effet, l'AUC de la digoxine avec la prise de millepertuis a été réduit de 25% et sa Cmax de 33% en comparaison la digoxine seule.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin (and other constituents including hypericin, pseudohypericin, flavonoids)",
+            "value": "Hyperforin (and other constituents including hypericin, pseudohypericin, flavonoids)",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Dried hypericum extract (LI160, Jarsin 300)",
+            "value": "Dried hypericum extract (LI160, Jarsin 300)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Dilanacin",
+            "value": "Dilanacin",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "DIGOXIN",
+            "value": "DIGOXIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease of drug levels",
+            "value": "substrat",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "ABCB1",
+            "value": "ABCB1",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: détails en trop, manque les résultats de l'étude. Herb : nom de l'espèce incomplète. Drug: Effect"
+}

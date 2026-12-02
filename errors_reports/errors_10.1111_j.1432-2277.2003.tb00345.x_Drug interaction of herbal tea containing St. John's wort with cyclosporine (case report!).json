@@ -1,0 +1,67 @@
+{
+    "doi": "10.1111/j.1432-2277.2003.tb00345.x",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Les concentrations plasmatiques en ciclosporine étaient largement infra-thérapeutiques. Diminution des concentrations plasmatiques de ciclosporine en dessous des valeurs thérapeutiques avec un début de rejet et nécessité d'augmenter les doses d'immunosuppresseurs. Retour à la normale après arrêt du millepertuis. Activation par l'hyperforine du PXR (Pregnane X Receptor) = induction du CYP 3A4 et de la glycoprotéine P. Alscher décrit le cas d'un patient de 57ans, greffe rénale. Concentrations en ciclosporine stable durant deux ans. Puis déclin soudain de la concentration, malgré l'augmentation de posologie. Consommation de millepertuis associé à plusieurs plantes. 5 jours après l'arrêt, augmentation des taux de ciclosporine. Fugh-Berman (2001) évoque 7 case report. 15 cas rapportés dans les articles suivants : Ahmed, 2001 ; Alscher, 2003 ; Barone, 2000 ; Barone, 2001 ; Breidenbach, Lancet. 2000 ; Breidenbach, Transplantation. 2000 ; Karliova, 2000 ; Mai, 2000 ; Mandelbaum, 2000 ; Moschella, 2001 ; Ruschitzka, 2000.",
+    "english_summary": "A clinical study was conducted on one kidney transplant patient receiving long-term cyclosporine and prednisolone therapy (observation of cyclosporine blood levels before and after discontinuation of an herbal tea containing St. John's wort). The study demonstrated a significant effect of the St. John’s wort herbal tea mixture on CYP3A4. St. John’s wort induces CYP3A4 and P-glycoprotein-mediated transport/efflux, leading to increased metabolism and reduced bioavailability of cyclosporine.",
+    "french_summary": "Une étude clinique a été menée sur un patient transplanté rénal sous traitement prolongé à la cyclosporine et à la prednisolone (observation des niveaux sanguins de cyclosporine avant et après l'arrêt d'une tisane contenant du millepertuis). L'étude a démontré un effet significatif du mélange de tisane à base de millepertuis sur le CYP3A4. Le millepertuis induit le CYP3A4 et le transport/efflux médié par la P-glycoprotéine, entraînant une augmentation du métabolisme et une réduction de la biodisponibilité de la cyclosporine.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St. John’s wort",
+            "value": "St. John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "perforatum",
+            "error": false
+        },
+        "Active molecule": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Herbal tea mixture",
+            "value": "Herbal tea mixture",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "CICLOSPORIN",
+            "value": "CICLOSPORIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease of drug levels",
+            "value": "decrease of drug levels",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: Wrong article type in triage step : case report"
+}

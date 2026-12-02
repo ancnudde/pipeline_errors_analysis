@@ -1,0 +1,69 @@
+{
+    "doi": "10.1080/02813430701442768",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique randomisée en crossover sur 24 sujets hypercholestérolémiques recevant de 10 à 40mg/jour de simvastatine et 300mg deux fois/jour de millepertuis (comprimé d'extrait) durant 12 semaines. Augmentation du LDL cholestérol et du cholestérol total.",
+    "english_summary": "An open-label clinical study was conducted in 24 patients with hypercholesterolemia who were treated with a stable dose of simvastatin (10-40 mg daily) for at least three months. This was a controlled, randomized, crossover study comparing the effects of a St. John's Wort product (Movina) and a control (multivitamin tablet Vitamineral) on cholesterol levels in patients treated with simvastatin. The study demonstrated a significant effect of St. John's Wort 300 mg taken twice daily for 14 days, on  on cholesterol levels. St. John's Wort induces CYP3A4 and P-glycoprotein, leading to increased metabolism and decreased plasma concentration of simvastatin, thereby reducing its lipid-lowering effect. Indeed, compared to the control, the concentration of LDL cholesterol as well as total cholesterol was significantly increased, the concentration of HDL cholesterol remained generally stable. the triglyceride concentration was significantly increased but only in women.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 24 patients atteints d'hypercholestérolémie traités avec une dose stable de simvastatine (10-40 mg par jour) pendant au moins trois mois. Il s'agissait d'une étude contrôlée, randomisée et croisée comparant les effets d'un produit à base de millepertuis (Movina) et d'un contrôle (comprimé de multivitamines Vitamineral) sur les niveaux de cholestérol chez des patients traités avec de la simvastatine. L'étude a montré un effet significatif du millepertuis, 300 mg, pris deux fois par jour pendant 14jours, sur les niveau de cholestérol. Le millepertuis induit le CYP3A4 et la P-glycoprotéine, entraînant une augmentation du métabolisme et une diminution de la concentration plasmatique de la simvastatine, réduisant ainsi son effet hypolipidémiant. En effet, en comparaison avec le contrôle, la concentration en LDL cholestérol ainsi qu'en cholestérol total a été significativement augmentée, la concentration en HDL cholestérol est restée globalement stable. La concentration en triglycérides a été significativement augmentée mais seulement chez les femmes. ",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John's Wort",
+            "value": "St John's Wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "Hypericum perforatum",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin, Hypericin",
+            "value": "Hyperforin, Hypericin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Commercial tablet (Movina®), 300 mg per tablet, twice daily",
+            "value": "Movina, 300 mg per tablet",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Zocor",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "SIMVASTATIN",
+            "value": "SIMVASTATIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "decrease",
+            "value": "substrate",
+            "error": true
+        },
+        "Target": {
+            "initial_value": "CYP3A4",
+            "value": "CYP3A4",
+            "error": false
+        }
+    },
+    "error_types": [
+        "Inadequate description level"
+    ],
+    "other_errors": "Other errors: mauvaise compréhension globale de l'étude, conclusion incomplète, détail en trop. Herb : espèce incomplète, préparation. Drug : pas de nom commercial"
+}

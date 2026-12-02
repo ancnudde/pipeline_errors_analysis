@@ -1,0 +1,67 @@
+{
+    "doi": "10.1016/j.clpt.2004.07.004",
+    "checks": {
+        "target": false,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "",
+    "english_summary": "A double-blind clinical study was conducted in 10 renal transplant patients with stable allograft function and on a stable cyclosporine regimen. Two St John’s Wort (SJW) preparations with high and low hyperforin (HYF) content were compared in a crossover design. Each patient received both treatments for 14 days, separated by a 27-day washout period. The study demonstrated a significant effect of St John’s Wort extracted using supercritical carbon dioxide (for high-hyperforin content) on ABCB1. Hyperforin induces P-glycoprotein (P-gp), which actively effluxes cyclosporine back into the intestinal lumen, thereby reducing its absorption and bioavailability.",
+    "french_summary": "Une étude clinique en double aveugle a été menée auprès de 10 patients transplantés rénaux présentant une fonction stable de l'allogreffe et suivant un régime stable de cyclosporine. Deux préparations de millepertuis (SJW) à teneur élevée et faible en hyperforine (HYF) ont été comparées selon un schéma croisé. Chaque patient a reçu les deux traitements pendant 14 jours, séparés par une période de washout de 27 jours. L'étude a montré un effet significatif du millepertuis extrait par dioxyde de carbone supercritique (pour une teneur élevée en hyperforine) sur ABCB1. L'hyperforine induit la P-glycoprotéine (P-gp), qui expulse activement la cyclosporine dans la lumière intestinale, réduisant ainsi son absorption et sa biodisponibilité.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "St John’s wort",
+            "value": "St John’s wort",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "perforatum",
+            "value": "perforatum",
+            "error": false
+        },
+        "Active molecule": {
+            "initial_value": "Hyperforin",
+            "value": "Hyperforin",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Supercritical carbon dioxide extraction (for high-hyperforin content)",
+            "value": "Supercritical carbon dioxide extraction (for high-hyperforin content)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inducer",
+            "value": "inducer",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Sandimmun Optoral/Neoral",
+            "value": "Sandimmun Optoral/Neoral",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "CICLOSPORIN",
+            "value": "CICLOSPORIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "ABCB1",
+            "value": "ABCB1",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: la target présenté n'est pas étudier dans l'étude "
+}

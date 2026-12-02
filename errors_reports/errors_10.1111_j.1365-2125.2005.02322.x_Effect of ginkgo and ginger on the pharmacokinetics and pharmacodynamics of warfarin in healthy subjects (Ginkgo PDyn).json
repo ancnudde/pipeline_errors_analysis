@@ -1,0 +1,69 @@
+{
+    "doi": "10.1111/j.1365-2125.2005.02322.x",
+    "checks": {
+        "target": false,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique randomisée sur 12 sujets recevant 2X40mg 3 fois/jour durant 7 jours de ginkgo (comprimés EGb 761). Aucun effet sur la pharmacocinétique du S- ou R-warfarine. Aucun effet sur CYP2C9.",
+    "english_summary": "An open-label clinical study was conducted in 12 healthy male subjects. The study was a three-way crossover design involving warfarin alone (single administration of 25mg), warfarin with ginkgo (4g three times a day), and warfarin with ginger (1,2g three times a day). The study showed a non-significant effect of Ginkgo tablets containing standardized dry extract (Tavonin™) on pharmacodynamics. Ginkgo did not affect INR or platelet aggregation, indicating no significant impact on warfarin's anticoagulant effect.",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 12 sujets masculins en bonne santé. L'étude était conçue selon un schéma croisé à trois voies incluant la warfarine seule (administration unique de 25mg), la warfarine avec du ginkgo (4g trois fois par jour), et la warfarine avec du gingembre (1,2g trois fois par jour). L'étude a montré un effet non significatif des comprimés de ginkgo contenant un extrait sec standardisé (Tavonin™) sur la pharmacodynamique. Le ginkgo n'a pas affecté l'INR ni l'agrégation plaquettaire, indiquant qu'il n'y a pas d'impact significatif sur l'effet anticoagulant de la warfarine.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "Ginkgo",
+            "value": "Ginkgo",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "biloba",
+            "value": "Ginkgo biloba",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "EGb 761 (standardized dry extract)",
+            "value": "ginkgo flavonglycosides, ginkgolides, bilobalide",
+            "error": true
+        },
+        "Preparation": {
+            "initial_value": "Tablet containing standardized dry extract (Tavonin™)",
+            "value": "Zingiber officinale, extract equivalent to 0.4 g of ginger rhizome powder",
+            "error": true
+        },
+        "Plant part": {
+            "initial_value": "LEAF",
+            "value": "LEAF",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "neither inducer nor inhibitor",
+            "value": "None",
+            "error": true
+        },
+        "Commercial names": {
+            "initial_value": "Coumadin",
+            "value": "Coumadin",
+            "error": false
+        },
+        "INN": {
+            "initial_value": "WARFARIN",
+            "value": "WARFARIN",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "anticoagulant",
+            "value": "anticoagulant",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "Pharmacodynamics",
+            "value": "Hemorrhage",
+            "error": true
+        }
+    },
+    "error_types": [
+        "Missing Babine score"
+    ],
+    "other_errors": "Other errors: trop de détails, manque de posologie, conclusion incomplète. Herb : espèce incomplète, molécule active, et préparation, effect : none. Drug : ici pharmacodynamique --> mettre une nouvelle  Target \"hémorragie\" "
+}

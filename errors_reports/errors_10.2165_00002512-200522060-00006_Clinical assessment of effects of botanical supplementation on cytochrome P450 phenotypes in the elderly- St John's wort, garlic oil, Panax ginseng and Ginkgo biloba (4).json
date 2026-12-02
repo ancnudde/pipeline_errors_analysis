@@ -1,0 +1,67 @@
+{
+    "doi": "10.2165/00002512-200522060-00006",
+    "checks": {
+        "target": true,
+        "study": true,
+        "herb": true,
+        "drug": true
+    },
+    "manual_babine_score": "",
+    "initial_hedrine_text": "Etude clinique randomisée sur 12 sujets recevant 500mg 3 fois/jour durant 28 jours de panax ginseng titré à 5% de ginsenosides. Diminution du taux de récupération de la débrosaquine urinaire de 7% (p=0.003). Inhibition du CYP2D6.",
+    "english_summary": "An open-label clinical study was conducted in 12 healthy elderly volunteers. Each subject received four botanical supplements (St. John’s wort 300 mg three times daily standardized to 0.3% hypericin, garlic oil 500 mg three times daily, Panax ginseng 500 mg three times daily\nstandardized to 5% ginsenosides, and Ginkgo biloba 60 mg four times daily standardized to 24% flavone glycosides and 6% terpene lactones) separately, in a randomized sequence, with each supplementation period lasting 28 days, followed by a 30-day washout period. Probe drug cocktails of midazolam 8mg, caffeine 100mg, chlorzoxazone 500mg, and debrisoquine 5mg were administered before and at the end of supplementation. The study demonstrated that the standardized extract of Panax ginseng (5% ginsenoside) leads to a decrease in debrisoquine urinary recovery ratios by 7% on CYP2D6. While Panax ginseng inhibits CYP2D6 activity, the effect is minor and likely not clinically relevant.\n\n",
+    "french_summary": "Une étude clinique ouverte a été menée auprès de 12 volontaires âgés en bonne santé. Chaque sujet a reçu quatre suppléments botaniques (millepertuis 300mg 3 fois par jour standardisé à 0,3% en hypericine, huile d'ail 500mg 3 fois par jour, Panax ginseng 500mg 3 fois par jour standardisée à 5% de ginsenosides et Ginkgo biloba 60mg 4 fois par jour standardisé à 24% de flavones glycoside et 6% de lactones terpéniques) séparément, dans une séquence aléatoire, chaque période de supplémentation a duré 28 jours, suivie d'une période de washout de 30 jours. Un mélange de midazolam 8 mg, caféine 100 mg, chlorzoxazone 500 mg, and debrisoquine 5mg a été administré avant et après la supplémentation. L’étude a montré que l’extrait standardisé de Panax ginseng (5 % de ginsénosides) entraine une diminution du taux de récupération de la débrosaquine urinaire de 7% de  sur le CYP2D6. Bien que le Panax ginseng inhibe l’activité du CYP2D6, cet effet est mineur et probablement sans pertinence clinique.",
+    "herb_drug_fields": {
+        "Common name": {
+            "initial_value": "Panax Ginseng",
+            "value": "Panax Ginseng",
+            "error": false
+        },
+        "Species": {
+            "initial_value": "ginseng",
+            "value": "Panax ginseng",
+            "error": true
+        },
+        "Active molecule": {
+            "initial_value": "Ginsenosides (e.g., Rb1, Rb2, Rg1)",
+            "value": "Ginsenosides (e.g., Rb1, Rb2, Rg1)",
+            "error": false
+        },
+        "Preparation": {
+            "initial_value": "Standardized extract (5% ginsenosides)",
+            "value": "Standardized extract (5% ginsenosides)",
+            "error": false
+        },
+        "Plant part": {
+            "initial_value": "NA",
+            "value": "NA",
+            "error": false
+        },
+        "Herb effect": {
+            "initial_value": "inhibitor",
+            "value": "inhibitor",
+            "error": false
+        },
+        "Commercial names": {
+            "initial_value": "Debrisoquine",
+            "value": "NA",
+            "error": true
+        },
+        "INN": {
+            "initial_value": "DEBRISOQUINE",
+            "value": "DEBRISOQUINE",
+            "error": false
+        },
+        "Drug effect": {
+            "initial_value": "substrate",
+            "value": "substrate",
+            "error": false
+        },
+        "Target": {
+            "initial_value": "CYP2D6",
+            "value": "CYP2D6",
+            "error": false
+        }
+    },
+    "error_types": [],
+    "other_errors": "Other errors: il manque les doses et posologies des plantes ainsi que des médicaments, le nom de l'espèce est incomplet, Missing condition from the\nstudy : le déroulé de l'étude n'est pas correctement exprimé, pas de nom commercial, mécanisme non expliqué et confus "
+}
